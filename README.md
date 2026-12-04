@@ -31,10 +31,10 @@ Topics will be added as I progress through DSA.
 
 | Difficulty | Problems Solved |
 |------------|-----------------|
-| Easy       | 0 |
+| Easy       | 1 |
 | Medium     | 0 |
 | Hard       | 0 |
-| **Total**  | **0** |
+| **Total**  | **1** |
 
 ## LeetCode Profile
 
