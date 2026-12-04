@@ -38,7 +38,7 @@ Topics will be added as I progress through DSA.
 
 ## LeetCode Profile
 
-[Visit my LeetCode Profile](YOUR_LEETCODE_PROFILE_LINK)
+https://leetcode.com/u/RonitRastogi/
 
 ---
 
